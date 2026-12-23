@@ -15,15 +15,15 @@
   <rect x="18" y="18" width="664" height="164" rx="18"
         fill="#ffffff" fill-opacity="0.06" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="1.5"/>
 
-  <text x="350.0" y="66.0" text-anchor="middle"
+  <text x="350.0" y="96.0" text-anchor="middle"
         font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="600"
         fill="#E0F7FF">
-    <tspan x="350.0" dy="0">It isn't what you have or who you are or where</tspan><tspan x="350.0" dy="30">you are or what you are doing that makes you</tspan><tspan x="350.0" dy="30">happy or unhappy. It is what you think about</tspan><tspan x="350.0" dy="30">it.</tspan>
+    <tspan x="350.0" dy="0">Do what you can, with what you have, where you</tspan><tspan x="350.0" dy="30">are.</tspan>
   </text>
 
   <text x="350.0" y="172" text-anchor="middle"
         font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="500"
         fill="#C4B5FD">
-    — Dale Carnegie
+    — Theodore Roosevelt
   </text>
 </svg>
